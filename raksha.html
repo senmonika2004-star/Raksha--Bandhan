@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Raksha Bandhan Wishes</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            text-align: center;
+            background: linear-gradient(135deg, #ffe4ec, #fff6f9);
+            color: #333;
+            margin: 0;
+            padding: 0;
+        }
+
+        h1 {
+            margin-top: 30px;
+            color: #d6336c;
+        }
+
+        .buttons {
+            margin-top: 40px;
+            display: flex;
+            flex-direction: column; /* Stack vertically */
+            align-items: center; /* Center horizontally */
+        }
+
+        button {
+            background-color: #ffb3c1;
+            border: none;
+            padding: 15px 25px;
+            margin: 10px;
+            font-size: 16px;
+            border-radius: 30px;
+            cursor: pointer;
+            transition: 0.3s;
+            width: 200px; /* Equal size buttons */
+        }
+
+        button:hover {
+            background-color: #ff8fa3;
+            transform: scale(1.05);
+        }
+
+        .wish-box {
+            margin-top: 30px;
+            background-color: white;
+            padding: 20px;
+            display: inline-block;
+            border-radius: 15px;
+            max-width: 500px;
+            box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+            animation: fadeIn 0.5s ease-in-out;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(-10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body>
+
+    <h1>💝 Happy Raksha Bandhan 💝</h1>
+    <p>Select your name to receive your special wish!</p>
+
+    <div class="buttons">
+        <button onclick="showWish('Navin')">Navin</button>
+        <button onclick="showWish('Pravin')">Pravin</button>
+        <button onclick="showWish('Robin')">Robin</button>
+        <button onclick="showWish('Mukil')">Mukil</button>
+    </div>
+
+    <div id="wishArea"></div>
+
+    <script>
+        function showWish(brother) {
+            let wishes = {
+                Navin: "Dear Navin Anna, On this Raksha Bandhan, I pray for your happiness, health, and endless success. You will always be my guiding star. 💖",
+                Pravin: "Dear Pravin Anna, Thank you for always protecting me and being my strength. May our bond grow even stronger. 🌸",
+                Robin: "Dear Robin Anna, You are my best friend and my forever supporter. May your life be filled with joy and peace. 🌟",
+                Mukil: "Dear Mukil Anna, You are a blessing in my life. Wishing you love, happiness, and prosperity always. 🌹"
+            };
+
+            document.getElementById("wishArea").innerHTML =
+                `<div class="wish-box">${wishes[brother]}</div>`;
+        }
+    </script>
+
+</body>
+</html>

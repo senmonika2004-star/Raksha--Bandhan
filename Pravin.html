@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Raksha Bandhan - Pravin</title>
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(270deg, #fbc2eb, #a6c1ee, #fbc2eb);
+            background-size: 600% 600%;
+            animation: gradientShift 12s ease infinite, fadeIn 1.2s ease-in;
+            text-align: center;
+            padding: 50px;
+        }
+        h1 {
+            font-size: 36px;
+            animation: slideUp 1.2s ease-out;
+        }
+        .name {
+            color: #ff4d6d;
+            text-shadow: 0 0 10px #ff4d6d, 0 0 20px #ff99aa, 0 0 30px #ff4d6d;
+            animation: glowPulse 2s infinite alternate;
+        }
+        p {
+            font-size: 20px;
+            line-height: 1.6;
+            color: #444;
+            max-width: 700px;
+            margin: auto;
+            animation: slideUp 1.5s ease-out;
+            animation-delay: 0.3s;
+            animation-fill-mode: backwards;
+        }
+        button {
+            margin-top: 30px;
+            background-color: #8e44ad;
+            color: white;
+            padding: 12px 25px;
+            font-size: 18px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            animation: slideUp 1.5s ease-out;
+            animation-delay: 0.6s;
+            animation-fill-mode: backwards;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        button:hover {
+            background-color: #732d91;
+            transform: scale(1.05);
+            box-shadow: 0 0 15px #732d91, 0 0 25px #a678d1;
+        }
+
+        /* Animations */
+        @keyframes fadeIn {
+            0% { opacity: 0; }
+            100% { opacity: 1; }
+        }
+        @keyframes slideUp {
+            0% { opacity: 0; transform: translateY(20px); }
+            100% { opacity: 1; transform: translateY(0); }
+        }
+        @keyframes glowPulse {
+            0% { text-shadow: 0 0 10px #ff4d6d, 0 0 20px #ff99aa, 0 0 30px #ff4d6d; }
+            100% { text-shadow: 0 0 20px #ff4d6d, 0 0 40px #ff99aa, 0 0 60px #ff4d6d; }
+        }
+        @keyframes gradientShift {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+    </style>
+</head>
+<body>
+    <h1>Happy Raksha Bandhan, <span class="name">Pravin Anna</span> 🎉</h1>
+    <p>
+        Dear Pravin Anna,<br><br>
+        You have always been my pillar of strength and a source of endless encouragement.  
+        Your protective nature and loving heart make me feel safe and valued every single day.  
+        On this Raksha Bandhan, I wish for your dreams to come true and for your life to be filled with joy, peace, and good health.  
+        May our bond grow stronger with each passing year, and may we always stand by each other through every phase of life. 🌸
+    </p>
+    <button onclick="location.href='index.html'">Go Back</button>
+</body>
+</html>
